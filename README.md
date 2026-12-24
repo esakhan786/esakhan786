@@ -252,7 +252,7 @@ An AI-powered fitness application designed to provide personalized workout guida
 ## 🤝 Let's Connect
 
 - GitHub: https://github.com/esakhan786
-- LinkedIn: [[Your LinkedIn Profile URL]](https://www.linkedin.com/in/esa-khan-1b4941385/)
+- LinkedIn: (https://www.linkedin.com/in/esa-khan-1b4941385/)
 
 Always interested in building intelligent systems, solving real-world problems, and collaborating on impactful AI projects.
 
