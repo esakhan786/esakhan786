@@ -48,6 +48,20 @@ AI Engineer specializing in building intelligent applications, LLM-powered syste
 - Feature Engineering and Selection
 - Model Evaluation and Optimization
 - Cross-Validation and Hyperparameter Tuning
+### Technology Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,fastapi,flask,react,nodejs,mongodb,postgres,docker,git,github,pytorch,tensorflow,vscode" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/FAISS-00599C?style=for-the-badge" />
+</p>
 
 ### 2. Deep Learning
 - Artificial Neural Networks (ANN)
@@ -241,3 +255,26 @@ An AI-powered fitness application designed to provide personalized workout guida
 - LinkedIn: [[Your LinkedIn Profile URL]](https://www.linkedin.com/in/esa-khan-1b4941385/)
 
 Always interested in building intelligent systems, solving real-world problems, and collaborating on impactful AI projects.
+
+
+### Technology Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,fastapi,flask,react,nodejs,mongodb,postgres,docker,git,github,pytorch,tensorflow,vscode" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/FAISS-00599C?style=for-the-badge" />
+</p>
+
+
+## 👀 Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=esakhan786&label=Profile%20Views&color=blueviolet&style=for-the-badge"/>
+</p>
