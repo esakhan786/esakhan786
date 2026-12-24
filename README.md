@@ -1,3 +1,8 @@
+<div align="center">
+  <img src="https://raw.githubusercontent.com/esakhan786/esakhan786/main/Esa%20Khan%20AI_ML%20Engineer%20Tech%20Banner.png" width="100%" alt="Esa Khan AI/ML Engineer Banner">
+</div>
+
+<br>
 <p align="center">
   <img src="./Esa%20Khan%20AI_ML%20Engineer%20Tech%20Banner.png"
        alt="Esa Khan - AI/ML Engineer"
