@@ -1,13 +1,10 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/esakhan786/esakhan786/main/Esa%20Khan%20AI_ML%20Engineer%20Tech%20Banner.png" width="100%" alt="Esa Khan AI/ML Engineer Banner">
-</div>
-
-<br>
 <p align="center">
-  <img src="./Esa%20Khan%20AI_ML%20Engineer%20Tech%20Banner.png"
+  <img src="https://raw.githubusercontent.com/esakhan786/esakhan786/main/banner.png.png"
        alt="Esa Khan - AI/ML Engineer"
        width="100%">
 </p>
+
+<br>
 # Hi, I'm Esa Khan 👋
 
 ### AI/ML Engineer | Generative AI | Agentic AI | Advanced RAG | LLM Engineering
