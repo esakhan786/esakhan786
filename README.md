@@ -285,3 +285,17 @@ Always interested in building intelligent systems, solving real-world problems, 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=esakhan786&label=Profile%20Views&color=blueviolet&style=for-the-badge"/>
 </p>
+
+<h2 align="center">📊 GitHub Analytics</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=esakhan786&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=esakhan786&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br><br>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=esakhan786&theme=tokyonight&hide_border=true" />
+
+</div>
